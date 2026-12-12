@@ -287,7 +287,7 @@ void drawWebUiScreen(bool mode_ap) {
 
     if (mode_ap) {
         tft.setCursor(padX, currentY);
-        tft.print("Net: Kantheyy/brucenet");
+        tft.print("Net: Srix/brucenet");
         currentY += LH * FP + 6;
     }
 

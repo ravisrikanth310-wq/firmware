@@ -1,6 +1,6 @@
 /**
  * @file netcut.cpp
- * @brief NetCut ARP Module for Bruce - Kantheyy
+ * @brief NetCut ARP Module for Bruce - Srix
  * @description Ported from standalone NetCut ESP32. Uses LwIP netif->linkoutput()
  *              for safe ARP packet injection. All UI via Bruce loopOptions().
  */

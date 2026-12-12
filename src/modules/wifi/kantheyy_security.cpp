@@ -15,13 +15,13 @@ void IRAM_ATTR widsSniffer(void* buf, wifi_promiscuous_pkt_type_t type) {
   if (pkt->payload[0] == 0xC0 || pkt->payload[0] == 0xA0) deauthCount++;
 }
 
-void runKantheyyDeauthDetector() {
+void runSrixDeauthDetector() {
   pinMode(BUZZER_PIN, OUTPUT);
   esp_wifi_set_promiscuous(true);
   esp_wifi_set_promiscuous_rx_cb(&widsSniffer);
   tft.fillScreen(TFT_BLACK);
   tft.setTextColor(TFT_GREEN, TFT_BLACK);
-  tft.drawString("Kantheyy WIDS: Monitoring...", 10, 20, 2);
+  tft.drawString("Srix WIDS: Monitoring...", 10, 20, 2);
   for(int t=0; t<30; t++) {
     if (deauthCount > 5) {
       tft.fillScreen(TFT_RED);
@@ -35,10 +35,10 @@ void runKantheyyDeauthDetector() {
   esp_wifi_set_promiscuous(false);
 }
 
-void runKantheyyEvilTwinCheck() {
+void runSrixEvilTwinCheck() {
   tft.fillScreen(TFT_BLACK);
   tft.setTextColor(TFT_CYAN, TFT_BLACK);
-  tft.drawString("Kantheyy Evil Twin Scan", 10, 15, 2);
+  tft.drawString("Srix Evil Twin Scan", 10, 15, 2);
   int n = WiFi.scanNetworks();
   bool cloneFound = false;
   for (int i = 0; i < n; i++) {
@@ -57,10 +57,10 @@ void runKantheyyEvilTwinCheck() {
   delay(4000);
 }
 
-void runKantheyyIPScanner() {
+void runSrixIPScanner() {
   tft.fillScreen(TFT_BLACK);
   tft.setTextColor(TFT_YELLOW, TFT_BLACK);
-  tft.drawString("Kantheyy LAN IP Scanner", 10, 15, 2);
+  tft.drawString("Srix LAN IP Scanner", 10, 15, 2);
   if (WiFi.status() != WL_CONNECTED) {
     tft.drawString("Connect Wi-Fi First!", 10, 50, 2);
     delay(2000); return;
@@ -82,10 +82,10 @@ void runKantheyyIPScanner() {
   delay(4000);
 }
 
-void runKantheyyDistanceRadar() {
+void runSrixDistanceRadar() {
   tft.fillScreen(TFT_BLACK);
   tft.setTextColor(TFT_CYAN, TFT_BLACK);
-  tft.drawString("Kantheyy Distance Radar", 10, 15, 2);
+  tft.drawString("Srix Distance Radar", 10, 15, 2);
   int n = WiFi.scanNetworks();
   int y = 45;
   for (int i = 0; i < n && i < 6; i++) {
@@ -98,10 +98,10 @@ void runKantheyyDistanceRadar() {
   delay(5000);
 }
 
-void runKantheyy5GHzAudit() {
+void runSrix5GHzAudit() {
   tft.fillScreen(TFT_BLACK);
   tft.setTextColor(TFT_MAGENTA, TFT_BLACK);
-  tft.drawString("Kantheyy 5GHz Dual-Band", 10, 15, 2);
+  tft.drawString("Srix 5GHz Dual-Band", 10, 15, 2);
   tft.setTextColor(TFT_WHITE, TFT_BLACK);
   tft.drawString("Scanning Ch 36-165 (BW16)...", 10, 50, 2);
   HardwareSerial bw16(1);

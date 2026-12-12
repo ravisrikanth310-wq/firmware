@@ -3,7 +3,7 @@
 
 /**
  * @file netcut.h
- * @brief NetCut ARP Module for Bruce - Kantheyy
+ * @brief NetCut ARP Module for Bruce - Srix
  * @description ARP Poisoning / Restore / Troll module integrated into Bruce WiFi menu.
  *              Ported from standalone NetCut ESP32 firmware.
  *

@@ -66,11 +66,11 @@ void WifiMenu::optionsMenu() {
         options.push_back({"AP info", displayAPInfo});
     }
     options.push_back({"Wifi Atks", wifi_atk_menu});
-    options.push_back({"WIDS Deauth Alert", []() { runKantheyyDeauthDetector(); }});
-    options.push_back({"Evil Twin Check", []() { runKantheyyEvilTwinCheck(); }});
-    options.push_back({"LAN IP Scanner", []() { runKantheyyIPScanner(); }});
-    options.push_back({"WiFi Distance Radar", []() { runKantheyyDistanceRadar(); }});
-    options.push_back({"5GHz DualBand Audit", []() { runKantheyy5GHzAudit(); }});
+    options.push_back({"WIDS Deauth Alert", []() { runSrixDeauthDetector(); }});
+    options.push_back({"Evil Twin Check", []() { runSrixEvilTwinCheck(); }});
+    options.push_back({"LAN IP Scanner", []() { runSrixIPScanner(); }});
+    options.push_back({"WiFi Distance Radar", []() { runSrixDistanceRadar(); }});
+    options.push_back({"5GHz DualBand Audit", []() { runSrix5GHzAudit(); }});
     options.push_back({"Evil Portal", [=]() {
                            // WebUI cleanup now handled automatically inside EvilPortal constructor
                            EvilPortal();

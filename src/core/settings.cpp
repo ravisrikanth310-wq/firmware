@@ -1346,11 +1346,11 @@ void setGpsBaudrateMenu() {
 **  Handles Menu to set the WiFi AP SSID
 **********************************************************************/
 void setWifiApSsidMenu() {
-    const bool isDefault = bruceConfig.wifiAp.ssid == "Kantheyy";
+    const bool isDefault = bruceConfig.wifiAp.ssid == "Srix";
 
     options = {
-        {"Default (Kantheyy)",
-         [=]() { bruceConfig.setWifiApCreds("Kantheyy", bruceConfig.wifiAp.pwd); },
+        {"Default (Srix)",
+         [=]() { bruceConfig.setWifiApCreds("Srix", bruceConfig.wifiAp.pwd); },
          isDefault                                                                            },
         {"Custom",
          [=]() {

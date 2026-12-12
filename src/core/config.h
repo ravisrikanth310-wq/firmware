@@ -71,7 +71,7 @@ public:
     // Wifi
     Credential webUI = {"admin", "bruce"};
     std::vector<String> webUISessions = {}; // FIFO queue of session tokens
-    WiFiCredential wifiAp = {"Kantheyy", "brucenet"};
+    WiFiCredential wifiAp = {"Srix", "brucenet"};
     std::map<String, String> wifi = {};
     std::set<String> evilWifiNames = {};
     String wifiMAC = ""; //@IncursioHack
@@ -106,8 +106,8 @@ public:
     std::vector<String> disabledMenus = {};
 
     std::vector<QrCodeEntry> qrCodes = {
-        {"Bruce AP",   "WIFI:T:WPA;S:Kantheyy;P:brucenet;;"},
-        {"Bruce Wiki", "https://github.com/Kantheyy/Bruce/wiki"},
+        {"Bruce AP",   "WIFI:T:WPA;S:Srix;P:brucenet;;"},
+        {"Bruce Wiki", "https://github.com/Srix/Bruce/wiki"},
         {"Bruce Site", "https://bruce.computer"            },
         {"Rickroll",   "https://youtu.be/dQw4w9WgXcQ"      }
     };
