@@ -179,7 +179,7 @@ void shark_loop() {
             while (check(SelPress)) { vTaskDelay(pdMS_TO_TICKS(1)); } // debounce
             options = {
                 {"Pirata",       [=]() { displayError("github.com/bmorcelli", true); }   },
-                {"pr3y",         [=]() { displaySuccess("github.com/pr3y", true); }      },
+                {"Kantheyy",         [=]() { displaySuccess("github.com/Kantheyy", true); }      },
                 {"IncursioHack", [=]() { displayInfo("github.com/IncursioHack", true); } },
                 {"r3ck",         [=]() { displayInfo("github.com/rennancockles", true); }},
             };

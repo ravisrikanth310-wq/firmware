@@ -1,5 +1,5 @@
 /**
- * ble_spam.cpp — BLE Spam Module for Bruce Firmware
+ * ble_spam.cpp — BLE Spam Module for Bruce - Kantheyy
  *
  * Original BLE spam implementation by Bruce/EA7KDO.
  *
