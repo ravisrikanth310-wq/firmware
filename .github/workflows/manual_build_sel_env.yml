@@ -204,3 +204,19 @@ jobs:
           echo "Git Hash: $(git describe --always --dirty)"
           echo "Built files:"
           ls -la Bruce-*.* 2>/dev/null || echo "No Bruce files found"
+
+      - name: Create Srix Single Merged Bin
+        if: success()
+        run: |
+          pip install -q esptool
+          BOOT_BIN=$(find .pio/build -name "bootloader.bin" | head -n 1)
+          PART_BIN=$(find .pio/build -name "partitions.bin" | head -n 1)
+          FIRM_BIN=$(find .pio/build -name "firmware.bin" | head -n 1)
+          BOOT_APP=$(find ~/.platformio -name "boot_app0.bin" | head -n 1)
+          python3 -m esptool --chip esp32 merge_bin -o Srix_3.5TFT_MERGED.bin --flash_mode dio --flash_size 4MB 0x1000 "$BOOT_BIN" 0x8000 "$PART_BIN" 0xe000 "$BOOT_APP" 0x10000 "$FIRM_BIN"
+      - name: Upload Srix Merged Bin
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Srix_3.5TFT_MERGED
+          path: Srix_3.5TFT_MERGED.bin
